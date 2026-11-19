@@ -22,7 +22,7 @@ const cmu = localFont({
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section>
-      <h2 className='mb-[4pt] mt-[9pt] border-b-[0.6pt] border-black pb-[1pt] text-[12.5pt] [font-variant:small-caps]'>
+      <h2 className='mb-[3pt] mt-[7pt] border-b-[0.6pt] border-black pb-[1pt] text-[12.5pt] [font-variant:small-caps]'>
         {title}
       </h2>
       {children}
@@ -62,7 +62,7 @@ export default function Resume() {
     <main className='min-h-screen bg-stone-200 py-10 print:bg-white print:py-0'>
       <style>{'@page { size: A4; margin: 0; }'}</style>
       <article
-        className={`${cmu.className} mx-auto h-[297mm] w-[210mm] overflow-hidden bg-white px-[14mm] py-[12mm] text-[10.6pt] leading-[1.22] text-black shadow-xl print:shadow-none`}
+        className={`${cmu.className} mx-auto h-[297mm] w-[210mm] overflow-hidden bg-white px-[12mm] py-[9mm] text-[10.6pt] leading-[1.22] text-black shadow-xl print:shadow-none`}
       >
         <header className='mb-[6pt] text-center'>
           <h1 className='text-[25pt] font-bold leading-none tracking-[0.5pt] [font-variant:small-caps]'>{r.name}</h1>
@@ -89,7 +89,7 @@ export default function Resume() {
               <Entry title={job.role} right={job.when} subtitle={job.company} subRight={job.place} />
               <ul className='mb-[5pt] ml-[22pt] mt-[2pt] list-disc text-[9.6pt] marker:text-[7pt]'>
                 {job.points.map((pt) => (
-                  <li key={pt} className='mb-[1.2pt] pl-[2pt]'>
+                  <li key={pt} className='mb-[0.5pt] pl-[2pt]'>
                     {pt}
                   </li>
                 ))}
