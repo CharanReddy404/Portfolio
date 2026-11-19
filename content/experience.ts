@@ -28,6 +28,8 @@ export const experience: Experience[] = [
       'Designed and built Boost end to end, letting users add their own points to a colleague\'s recognition to amplify it.',
       'Shipped bulk points upload via CSV and editing recognition with points safely under concurrent edits; upgraded a service from Node.js 18 to 20 and fixed critical SonarQube findings.',
       'Merged 150+ PRs across Recognition, Rewards and Redemption with 80%+ code coverage, handled production support, and mentored two new backend engineers.',
+      'Shipped services through CI/CD pipelines (GitHub Actions, Jenkins) across 8 environments (dev, test, QA, perf, and prod in US, EU, CA and AU), running automated tests and SonarQube lint checks on every PR.',
+      'Containerized services with Docker (Dockerfiles defining Node version, build and deploy steps) and wrote Helm charts and Ingress configs to deploy on Kubernetes and expose service endpoints.',
       'Top Performer with 5/5 reviews in FY2025 and FY2026; received the Brilliant Beginner R&D Award (Apr 2025) and the Simpplr Rising Star award (Dec 2025).',
     ],
     tech: [
@@ -44,6 +46,7 @@ export const experience: Experience[] = [
       'Redis',
       'Docker',
       'Kubernetes',
+      'Helm',
       'GitHub Actions',
       'Jenkins',
       'Turborepo',
