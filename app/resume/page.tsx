@@ -124,20 +124,6 @@ export default function Resume() {
             <Entry key={e.school} title={e.school} right={e.place} subtitle={e.degree} subRight={e.when} />
           ))}
         </Section>
-
-        <Section title='Certifications'>
-          <ul className='ml-[6pt] text-[9.6pt] leading-[1.32]'>
-            {r.certifications.map((c) => (
-              <li key={c.name} className='flex justify-between gap-[12pt]'>
-                <span>
-                  <strong>{c.name}</strong> | <em>{c.issuer}</em>
-                  {c.badge && <em> · {c.badge}</em>}
-                </span>
-                <span className='shrink-0 whitespace-nowrap'>{c.date}</span>
-              </li>
-            ))}
-          </ul>
-        </Section>
       </article>
     </main>
   );
