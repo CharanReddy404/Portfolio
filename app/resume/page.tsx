@@ -108,6 +108,17 @@ export default function Resume() {
           </div>
         </Section>
 
+        <Section title='Projects'>
+          {r.projects.map((pr) => (
+            <div key={pr.name} className='ml-[6pt] text-[9.6pt] leading-[1.32]'>
+              <p>
+                <strong>{pr.name}</strong> | <em>{pr.stack}</em>
+              </p>
+              <p className='ml-[16pt]'>{pr.point}</p>
+            </div>
+          ))}
+        </Section>
+
         <Section title='Education'>
           {r.education.map((e) => (
             <Entry key={e.school} title={e.school} right={e.place} subtitle={e.degree} subRight={e.when} />
